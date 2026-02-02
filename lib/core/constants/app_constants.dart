@@ -1,3 +1,5 @@
+import 'secrets.dart';
+
 /// App-wide constants
 class AppConstants {
   AppConstants._();
@@ -6,20 +8,20 @@ class AppConstants {
   static const String appName = 'Bike Tracker';
   static const String appVersion = '1.0.0';
 
-  // Supabase - Replace with your project credentials from https://supabase.com
-  static const String supabaseUrl = 'YOUR_SUPABASE_URL';
-  static const String supabaseAnonKey = 'YOUR_SUPABASE_ANON_KEY';
+  // Supabase - loaded from secrets.dart (gitignored)
+  static const String supabaseUrl = Secrets.supabaseUrl;
+  static const String supabaseAnonKey = Secrets.supabaseAnonKey;
 
-  // Strava API - Replace with your app credentials from https://www.strava.com/settings/api
-  static const String stravaClientId = 'YOUR_STRAVA_CLIENT_ID';
-  static const String stravaClientSecret = 'YOUR_STRAVA_CLIENT_SECRET';
+  // Strava API - loaded from secrets.dart (gitignored)
+  static const String stravaClientId = Secrets.stravaClientId;
+  static const String stravaClientSecret = Secrets.stravaClientSecret;
   static const String stravaRedirectUri = 'biketracker://strava-callback';
   static const String stravaAuthUrl = 'https://www.strava.com/oauth/authorize';
   static const String stravaTokenUrl = 'https://www.strava.com/oauth/token';
   static const String stravaApiBase = 'https://www.strava.com/api/v3';
 
-  // RevenueCat - Replace with your actual API key
-  static const String revenueCatApiKey = 'YOUR_REVENUECAT_API_KEY';
+  // RevenueCat - loaded from secrets.dart (gitignored)
+  static const String revenueCatApiKey = Secrets.revenueCatApiKey;
 
   // Wear thresholds (percentages)
   static const double wearWarningThreshold = 70.0;

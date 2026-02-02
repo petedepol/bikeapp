@@ -1,9 +1,11 @@
+import 'secrets.dart';
+
 /// Strava API configuration constants
 ///
 /// To use Strava integration:
 /// 1. Create an app at https://www.strava.com/settings/api
 /// 2. Set the callback domain to match your app's deep link scheme
-/// 3. Replace the placeholder values below with your actual credentials
+/// 3. Add your credentials to secrets.dart (gitignored)
 class StravaConstants {
   StravaConstants._();
 
@@ -15,10 +17,9 @@ class StravaConstants {
   /// Strava API base URL
   static const String apiBaseUrl = 'https://www.strava.com/api/v3';
 
-  /// OAuth credentials
-  /// TODO: Replace with your Strava API credentials from https://www.strava.com/settings/api
-  static const String clientId = 'YOUR_STRAVA_CLIENT_ID';
-  static const String clientSecret = 'YOUR_STRAVA_CLIENT_SECRET';
+  /// OAuth credentials - loaded from secrets.dart (gitignored)
+  static const String clientId = Secrets.stravaClientId;
+  static const String clientSecret = Secrets.stravaClientSecret;
 
   /// OAuth redirect URI - using localhost for Strava API compatibility
   static const String redirectUri = 'http://localhost/callback';

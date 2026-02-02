@@ -1,10 +1,11 @@
+import 'secrets.dart';
+
 /// OpenAI API configuration for bike scanner
 class OpenAIConstants {
   OpenAIConstants._();
 
-  /// OpenAI API key for GPT-4o Vision
-  /// TODO: Replace with your actual OpenAI API key from https://platform.openai.com/api-keys
-  static const String apiKey = 'YOUR_OPENAI_API_KEY';
+  /// OpenAI API key for GPT-4o Vision - loaded from secrets.dart (gitignored)
+  static const String apiKey = Secrets.openaiApiKey;
 
   /// API endpoint for chat completions
   static const String apiUrl = 'https://api.openai.com/v1/chat/completions';
